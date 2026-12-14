@@ -7,6 +7,7 @@ const NAV = [
   { href: '/#jangkauan', label: 'Jangkauan' },
   { href: '/market', label: 'Market' },
   { href: '/harga', label: 'Harga' },
+  { href: '/keamanan', label: 'Keamanan' },
   { href: '/tentang', label: 'Tentang' },
   { href: '/partner', label: 'Partner' },
   { href: '/kontak', label: 'Kontak' },
